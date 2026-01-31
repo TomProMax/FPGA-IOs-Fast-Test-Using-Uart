@@ -1,6 +1,6 @@
 /*
  * @Author: Tomood
- * @Date: 2026-01-31 20:41:28
+ * @Date: 2026-02-01 03:02:49
  * @Description: FPGA IOs test Demo
  * Copyright (c) 2026 by Tomood, All Rights Reserved. 
  */
@@ -12,7 +12,6 @@ module xc7a50t_bga484_pins #(
 ) (
     // system clock and reset
     input  wire clk,
-    input  wire rst_n,
     // IOs under test
     output wire P20,
     output wire P22,
@@ -27,28 +26,12 @@ module xc7a50t_bga484_pins #(
     output wire R19,
     output wire T19,
     output wire T20,
-    output wire W21,
-    output wire W22,
-    output wire AA20,
-    output wire AA21,
-    output wire Y21,
-    output wire Y22,
-    output wire AB21,
-    output wire AB22,
     output wire U20,
     output wire V20,
-    output wire W19,
-    output wire W20,
-    output wire Y18,
-    output wire Y19,
     output wire V18,
     output wire V19,
-    output wire AA19,
-    output wire AB20,
     output wire V17,
     output wire W17,
-    output wire AA18,
-    output wire AB18,
     output wire U17,
     output wire U18,
     output wire P14,
@@ -114,56 +97,7 @@ module xc7a50t_bga484_pins #(
     output wire M15,
     output wire M16,
     output wire M17,
-    output wire F15,
-    output wire F13,
-    output wire F14,
-    output wire F16,
-    output wire E17,
-    output wire C14,
-    output wire C15,
     output wire E13,
-    output wire E14,
-    output wire E16,
-    output wire D16,
-    output wire D14,
-    output wire D15,
-    output wire B15,
-    output wire B16,
-    output wire C13,
-    output wire B13,
-    output wire A15,
-    output wire A16,
-    output wire A13,
-    output wire A14,
-    output wire B17,
-    output wire B18,
-    output wire D17,
-    output wire C17,
-    output wire C18,
-    output wire C19,
-    output wire E19,
-    output wire D19,
-    output wire F18,
-    output wire E18,
-    output wire B20,
-    output wire A20,
-    output wire A18,
-    output wire A19,
-    output wire F19,
-    output wire F20,
-    output wire D20,
-    output wire C20,
-    output wire C22,
-    output wire B22,
-    output wire B21,
-    output wire A21,
-    output wire E22,
-    output wire D22,
-    output wire E21,
-    output wire D21,
-    output wire G21,
-    output wire G22,
-    output wire F21,
     output wire T3,
     output wire T1,
     output wire U1,
@@ -177,18 +111,6 @@ module xc7a50t_bga484_pins #(
     output wire Y1,
     output wire U3,
     output wire V3,
-    output wire AA1,
-    output wire AB1,
-    output wire AB3,
-    output wire AB2,
-    output wire Y3,
-    output wire AA3,
-    output wire AA5,
-    output wire AB5,
-    output wire Y4,
-    output wire AA4,
-    output wire V4,
-    output wire W4,
     output wire R4,
     output wire T4,
     output wire T5,
@@ -277,7 +199,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P20)
 );
 
@@ -290,7 +212,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P22)
 );
 
@@ -303,7 +225,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R22)
 );
 
@@ -316,7 +238,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P21)
 );
 
@@ -329,7 +251,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R21)
 );
 
@@ -342,7 +264,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )u22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U22)
 );
 
@@ -355,7 +277,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )v22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V22)
 );
 
@@ -368,7 +290,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )t21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T21)
 );
 
@@ -381,7 +303,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )u21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U21)
 );
 
@@ -394,7 +316,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P19)
 );
 
@@ -407,7 +329,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R19)
 );
 
@@ -420,7 +342,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )t19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T19)
 );
 
@@ -433,112 +355,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )t20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T20)
-);
-
-//W21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("W21\n"),
-    .STR_LEN   (4)
-)w21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (W21)
-);
-
-//W22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("W22\n"),
-    .STR_LEN   (4)
-)w22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (W22)
-);
-
-//AA20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA20\n"),
-    .STR_LEN   (5)
-)aa20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA20)
-);
-
-//AA21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA21\n"),
-    .STR_LEN   (5)
-)aa21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA21)
-);
-
-//Y21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y21\n"),
-    .STR_LEN   (4)
-)y21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y21)
-);
-
-//Y22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y22\n"),
-    .STR_LEN   (4)
-)y22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y22)
-);
-
-//AB21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB21\n"),
-    .STR_LEN   (5)
-)ab21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB21)
-);
-
-//AB22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB22\n"),
-    .STR_LEN   (5)
-)ab22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB22)
 );
 
 //U20
@@ -550,7 +368,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )u20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U20)
 );
 
@@ -563,60 +381,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )v20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V20)
-);
-
-//W19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("W19\n"),
-    .STR_LEN   (4)
-)w19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (W19)
-);
-
-//W20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("W20\n"),
-    .STR_LEN   (4)
-)w20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (W20)
-);
-
-//Y18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y18\n"),
-    .STR_LEN   (4)
-)y18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y18)
-);
-
-//Y19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y19\n"),
-    .STR_LEN   (4)
-)y19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y19)
 );
 
 //V18
@@ -628,7 +394,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )v18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V18)
 );
 
@@ -641,34 +407,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )v19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V19)
-);
-
-//AA19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA19\n"),
-    .STR_LEN   (5)
-)aa19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA19)
-);
-
-//AB20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB20\n"),
-    .STR_LEN   (5)
-)ab20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB20)
 );
 
 //V17
@@ -680,7 +420,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )v17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V17)
 );
 
@@ -693,34 +433,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )w17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W17)
-);
-
-//AA18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA18\n"),
-    .STR_LEN   (5)
-)aa18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA18)
-);
-
-//AB18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB18\n"),
-    .STR_LEN   (5)
-)ab18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB18)
 );
 
 //U17
@@ -732,7 +446,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )u17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U17)
 );
 
@@ -745,7 +459,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )u18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U18)
 );
 
@@ -758,7 +472,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P14)
 );
 
@@ -771,7 +485,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R14)
 );
 
@@ -784,7 +498,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R18)
 );
 
@@ -797,7 +511,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )t18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T18)
 );
 
@@ -810,7 +524,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N17)
 );
 
@@ -823,7 +537,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P17)
 );
 
@@ -836,7 +550,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P15)
 );
 
@@ -849,7 +563,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R16)
 );
 
@@ -862,7 +576,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N13)
 );
 
@@ -875,7 +589,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N14)
 );
 
@@ -888,7 +602,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )p16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P16)
 );
 
@@ -901,7 +615,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )r17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R17)
 );
 
@@ -914,7 +628,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N15)
 );
 
@@ -927,7 +641,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J16)
 );
 
@@ -940,7 +654,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H13)
 );
 
@@ -953,7 +667,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G13)
 );
 
@@ -966,7 +680,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G15)
 );
 
@@ -979,7 +693,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G16)
 );
 
@@ -992,7 +706,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J14)
 );
 
@@ -1005,7 +719,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H14)
 );
 
@@ -1018,7 +732,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G17)
 );
 
@@ -1031,7 +745,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G18)
 );
 
@@ -1044,7 +758,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J15)
 );
 
@@ -1057,7 +771,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H15)
 );
 
@@ -1070,7 +784,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H17)
 );
 
@@ -1083,7 +797,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H18)
 );
 
@@ -1096,7 +810,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J22)
 );
 
@@ -1109,7 +823,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H22)
 );
 
@@ -1122,7 +836,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H20)
 );
 
@@ -1135,7 +849,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )g20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G20)
 );
 
@@ -1148,7 +862,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K21)
 );
 
@@ -1161,7 +875,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K22)
 );
 
@@ -1174,7 +888,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M21)
 );
 
@@ -1187,7 +901,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L21)
 );
 
@@ -1200,7 +914,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J20)
 );
 
@@ -1213,7 +927,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j21_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J21)
 );
 
@@ -1226,7 +940,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J19)
 );
 
@@ -1239,7 +953,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )h19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H19)
 );
 
@@ -1252,7 +966,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K18)
 );
 
@@ -1265,7 +979,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K19)
 );
 
@@ -1278,7 +992,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L19)
 );
 
@@ -1291,7 +1005,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L20)
 );
 
@@ -1304,7 +1018,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N22)
 );
 
@@ -1317,7 +1031,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m22_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M22)
 );
 
@@ -1330,7 +1044,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M18)
 );
 
@@ -1343,7 +1057,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L18)
 );
 
@@ -1356,7 +1070,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n18_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N18)
 );
 
@@ -1369,7 +1083,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n19_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N19)
 );
 
@@ -1382,7 +1096,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )n20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N20)
 );
 
@@ -1395,7 +1109,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m20_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M20)
 );
 
@@ -1408,7 +1122,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K13)
 );
 
@@ -1421,7 +1135,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K14)
 );
 
@@ -1434,7 +1148,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M13)
 );
 
@@ -1447,7 +1161,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L13)
 );
 
@@ -1460,7 +1174,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K17)
 );
 
@@ -1473,7 +1187,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )j17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J17)
 );
 
@@ -1486,7 +1200,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l14_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L14)
 );
 
@@ -1499,7 +1213,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L15)
 );
 
@@ -1512,7 +1226,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )l16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L16)
 );
 
@@ -1525,7 +1239,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )k16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K16)
 );
 
@@ -1538,7 +1252,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m15_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M15)
 );
 
@@ -1551,7 +1265,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m16_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M16)
 );
 
@@ -1564,99 +1278,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )m17_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M17)
-);
-
-//F15
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F15\n"),
-    .STR_LEN   (4)
-)f15_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F15)
-);
-
-//F13
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F13\n"),
-    .STR_LEN   (4)
-)f13_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F13)
-);
-
-//F14
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F14\n"),
-    .STR_LEN   (4)
-)f14_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F14)
-);
-
-//F16
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F16\n"),
-    .STR_LEN   (4)
-)f16_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F16)
-);
-
-//E17
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E17\n"),
-    .STR_LEN   (4)
-)e17_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E17)
-);
-
-//C14
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C14\n"),
-    .STR_LEN   (4)
-)c14_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C14)
-);
-
-//C15
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C15\n"),
-    .STR_LEN   (4)
-)c15_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C15)
 );
 
 //E13
@@ -1668,554 +1291,8 @@ uart_tx_string #(
     .STR_LEN   (4)
 )e13_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (E13)
-);
-
-//E14
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E14\n"),
-    .STR_LEN   (4)
-)e14_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E14)
-);
-
-//E16
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E16\n"),
-    .STR_LEN   (4)
-)e16_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E16)
-);
-
-//D16
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D16\n"),
-    .STR_LEN   (4)
-)d16_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D16)
-);
-
-//D14
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D14\n"),
-    .STR_LEN   (4)
-)d14_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D14)
-);
-
-//D15
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D15\n"),
-    .STR_LEN   (4)
-)d15_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D15)
-);
-
-//B15
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B15\n"),
-    .STR_LEN   (4)
-)b15_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B15)
-);
-
-//B16
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B16\n"),
-    .STR_LEN   (4)
-)b16_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B16)
-);
-
-//C13
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C13\n"),
-    .STR_LEN   (4)
-)c13_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C13)
-);
-
-//B13
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B13\n"),
-    .STR_LEN   (4)
-)b13_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B13)
-);
-
-//A15
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A15\n"),
-    .STR_LEN   (4)
-)a15_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A15)
-);
-
-//A16
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A16\n"),
-    .STR_LEN   (4)
-)a16_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A16)
-);
-
-//A13
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A13\n"),
-    .STR_LEN   (4)
-)a13_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A13)
-);
-
-//A14
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A14\n"),
-    .STR_LEN   (4)
-)a14_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A14)
-);
-
-//B17
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B17\n"),
-    .STR_LEN   (4)
-)b17_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B17)
-);
-
-//B18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B18\n"),
-    .STR_LEN   (4)
-)b18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B18)
-);
-
-//D17
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D17\n"),
-    .STR_LEN   (4)
-)d17_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D17)
-);
-
-//C17
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C17\n"),
-    .STR_LEN   (4)
-)c17_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C17)
-);
-
-//C18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C18\n"),
-    .STR_LEN   (4)
-)c18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C18)
-);
-
-//C19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C19\n"),
-    .STR_LEN   (4)
-)c19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C19)
-);
-
-//E19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E19\n"),
-    .STR_LEN   (4)
-)e19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E19)
-);
-
-//D19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D19\n"),
-    .STR_LEN   (4)
-)d19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D19)
-);
-
-//F18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F18\n"),
-    .STR_LEN   (4)
-)f18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F18)
-);
-
-//E18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E18\n"),
-    .STR_LEN   (4)
-)e18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E18)
-);
-
-//B20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B20\n"),
-    .STR_LEN   (4)
-)b20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B20)
-);
-
-//A20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A20\n"),
-    .STR_LEN   (4)
-)a20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A20)
-);
-
-//A18
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A18\n"),
-    .STR_LEN   (4)
-)a18_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A18)
-);
-
-//A19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A19\n"),
-    .STR_LEN   (4)
-)a19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A19)
-);
-
-//F19
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F19\n"),
-    .STR_LEN   (4)
-)f19_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F19)
-);
-
-//F20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F20\n"),
-    .STR_LEN   (4)
-)f20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F20)
-);
-
-//D20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D20\n"),
-    .STR_LEN   (4)
-)d20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D20)
-);
-
-//C20
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C20\n"),
-    .STR_LEN   (4)
-)c20_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C20)
-);
-
-//C22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("C22\n"),
-    .STR_LEN   (4)
-)c22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (C22)
-);
-
-//B22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B22\n"),
-    .STR_LEN   (4)
-)b22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B22)
-);
-
-//B21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("B21\n"),
-    .STR_LEN   (4)
-)b21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (B21)
-);
-
-//A21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("A21\n"),
-    .STR_LEN   (4)
-)a21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (A21)
-);
-
-//E22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E22\n"),
-    .STR_LEN   (4)
-)e22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E22)
-);
-
-//D22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D22\n"),
-    .STR_LEN   (4)
-)d22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D22)
-);
-
-//E21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("E21\n"),
-    .STR_LEN   (4)
-)e21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (E21)
-);
-
-//D21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("D21\n"),
-    .STR_LEN   (4)
-)d21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (D21)
-);
-
-//G21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("G21\n"),
-    .STR_LEN   (4)
-)g21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (G21)
-);
-
-//G22
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("G22\n"),
-    .STR_LEN   (4)
-)g22_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (G22)
-);
-
-//F21
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("F21\n"),
-    .STR_LEN   (4)
-)f21_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (F21)
 );
 
 //T3
@@ -2227,7 +1304,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )t3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T3)
 );
 
@@ -2240,7 +1317,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )t1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T1)
 );
 
@@ -2253,7 +1330,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U1)
 );
 
@@ -2266,7 +1343,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U2)
 );
 
@@ -2279,7 +1356,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V2)
 );
 
@@ -2292,7 +1369,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )r3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R3)
 );
 
@@ -2305,7 +1382,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )r2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R2)
 );
 
@@ -2318,7 +1395,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W2)
 );
 
@@ -2331,7 +1408,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y2)
 );
 
@@ -2344,7 +1421,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W1)
 );
 
@@ -2357,7 +1434,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y1)
 );
 
@@ -2370,7 +1447,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U3)
 );
 
@@ -2383,164 +1460,8 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V3)
-);
-
-//AA1
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA1\n"),
-    .STR_LEN   (4)
-)aa1_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA1)
-);
-
-//AB1
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB1\n"),
-    .STR_LEN   (4)
-)ab1_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB1)
-);
-
-//AB3
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB3\n"),
-    .STR_LEN   (4)
-)ab3_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB3)
-);
-
-//AB2
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB2\n"),
-    .STR_LEN   (4)
-)ab2_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB2)
-);
-
-//Y3
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y3\n"),
-    .STR_LEN   (3)
-)y3_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y3)
-);
-
-//AA3
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA3\n"),
-    .STR_LEN   (4)
-)aa3_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA3)
-);
-
-//AA5
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA5\n"),
-    .STR_LEN   (4)
-)aa5_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA5)
-);
-
-//AB5
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AB5\n"),
-    .STR_LEN   (4)
-)ab5_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AB5)
-);
-
-//Y4
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("Y4\n"),
-    .STR_LEN   (3)
-)y4_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (Y4)
-);
-
-//AA4
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("AA4\n"),
-    .STR_LEN   (4)
-)aa4_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (AA4)
-);
-
-//V4
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("V4\n"),
-    .STR_LEN   (3)
-)v4_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (V4)
-);
-
-//W4
-uart_tx_string #(
-    .CLK_FREQ  (CLK_FREQ),
-    .BUAD_RATE (BUAD_RATE),
-    .GAP_TIME  (GAP_TIME),
-    .STR_DAT   ("W4\n"),
-    .STR_LEN   (3)
-)w4_io_uart(
-    .clk      (clk),
-    .rst_n    (rst_n),
-    .uart_txd (W4)
 );
 
 //R4
@@ -2552,7 +1473,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )r4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R4)
 );
 
@@ -2565,7 +1486,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )t4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T4)
 );
 
@@ -2578,7 +1499,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )t5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T5)
 );
 
@@ -2591,7 +1512,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U5)
 );
 
@@ -2604,7 +1525,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W6)
 );
 
@@ -2617,7 +1538,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W5)
 );
 
@@ -2630,7 +1551,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U6)
 );
 
@@ -2643,7 +1564,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V5)
 );
 
@@ -2656,7 +1577,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )r6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R6)
 );
 
@@ -2669,7 +1590,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )t6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (T6)
 );
 
@@ -2682,7 +1603,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y6)
 );
 
@@ -2695,7 +1616,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )aa6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (AA6)
 );
 
@@ -2708,7 +1629,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v7_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V7)
 );
 
@@ -2721,7 +1642,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w7_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W7)
 );
 
@@ -2734,7 +1655,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )ab7_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (AB7)
 );
 
@@ -2747,7 +1668,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )ab6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (AB6)
 );
 
@@ -2760,7 +1681,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v9_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V9)
 );
 
@@ -2773,7 +1694,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )v8_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (V8)
 );
 
@@ -2786,7 +1707,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )aa8_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (AA8)
 );
 
@@ -2799,7 +1720,7 @@ uart_tx_string #(
     .STR_LEN   (4)
 )ab8_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (AB8)
 );
 
@@ -2812,7 +1733,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y8_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y8)
 );
 
@@ -2825,7 +1746,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y7_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y7)
 );
 
@@ -2838,7 +1759,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )w9_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (W9)
 );
 
@@ -2851,7 +1772,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )y9_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (Y9)
 );
 
@@ -2864,7 +1785,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )u7_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (U7)
 );
 
@@ -2877,7 +1798,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )f4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (F4)
 );
 
@@ -2890,7 +1811,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )b1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (B1)
 );
 
@@ -2903,7 +1824,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )a1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (A1)
 );
 
@@ -2916,7 +1837,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )c2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (C2)
 );
 
@@ -2929,7 +1850,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )b2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (B2)
 );
 
@@ -2942,7 +1863,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )e1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (E1)
 );
 
@@ -2955,7 +1876,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )d1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (D1)
 );
 
@@ -2968,7 +1889,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )e2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (E2)
 );
 
@@ -2981,7 +1902,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )d2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (D2)
 );
 
@@ -2994,7 +1915,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )g1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G1)
 );
 
@@ -3007,7 +1928,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )f1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (F1)
 );
 
@@ -3020,7 +1941,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )f3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (F3)
 );
 
@@ -3033,7 +1954,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )e3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (E3)
 );
 
@@ -3046,7 +1967,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )k1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K1)
 );
 
@@ -3059,7 +1980,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )j1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J1)
 );
 
@@ -3072,7 +1993,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )h2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H2)
 );
 
@@ -3085,7 +2006,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )g2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G2)
 );
 
@@ -3098,7 +2019,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )k2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K2)
 );
 
@@ -3111,7 +2032,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )j2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J2)
 );
 
@@ -3124,7 +2045,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )j5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J5)
 );
 
@@ -3137,7 +2058,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )h5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H5)
 );
 
@@ -3150,7 +2071,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )h3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H3)
 );
 
@@ -3163,7 +2084,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )g3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G3)
 );
 
@@ -3176,7 +2097,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )h4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (H4)
 );
 
@@ -3189,7 +2110,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )g4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (G4)
 );
 
@@ -3202,7 +2123,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )k4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K4)
 );
 
@@ -3215,7 +2136,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )j4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J4)
 );
 
@@ -3228,7 +2149,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )l3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L3)
 );
 
@@ -3241,7 +2162,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )k3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K3)
 );
 
@@ -3254,7 +2175,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )m1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M1)
 );
 
@@ -3267,7 +2188,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )l1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L1)
 );
 
@@ -3280,7 +2201,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )m3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M3)
 );
 
@@ -3293,7 +2214,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )m2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M2)
 );
 
@@ -3306,7 +2227,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )k6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (K6)
 );
 
@@ -3319,7 +2240,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )j6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (J6)
 );
 
@@ -3332,7 +2253,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )l5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L5)
 );
 
@@ -3345,7 +2266,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )l4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L4)
 );
 
@@ -3358,7 +2279,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )n4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N4)
 );
 
@@ -3371,7 +2292,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )n3_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N3)
 );
 
@@ -3384,7 +2305,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )r1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (R1)
 );
 
@@ -3397,7 +2318,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )p1_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P1)
 );
 
@@ -3410,7 +2331,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )p5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P5)
 );
 
@@ -3423,7 +2344,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )p4_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P4)
 );
 
@@ -3436,7 +2357,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )p2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P2)
 );
 
@@ -3449,7 +2370,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )n2_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N2)
 );
 
@@ -3462,7 +2383,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )m6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M6)
 );
 
@@ -3475,7 +2396,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )m5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (M5)
 );
 
@@ -3488,7 +2409,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )p6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (P6)
 );
 
@@ -3501,7 +2422,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )n5_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (N5)
 );
 
@@ -3514,7 +2435,7 @@ uart_tx_string #(
     .STR_LEN   (3)
 )l6_io_uart(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd (L6)
 );
 

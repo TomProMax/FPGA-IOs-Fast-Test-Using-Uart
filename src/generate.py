@@ -43,7 +43,6 @@ def gen_verilog_code(txt_path, output_verilog_path="./output/top.sv"):
 ) (
     // system clock and reset
     input  wire clk,
-    input  wire rst_n,
     // IOs under test
 """
 
@@ -72,31 +71,29 @@ uart_tx_string #(
     .STR_LEN   ({str_len})
 ){inst_name}(
     .clk      (clk),
-    .rst_n    (rst_n),
+    .rst_n    (1'b1),
     .uart_txd ({pin})
 );
 
 """
         verilog_content += inst_code
 
-    # 模块结束
     verilog_content += "endmodule\n"
 
-    # ------------------- 新增代码：批量生成引脚约束文件 -------------------
-    # 约束文件保存路径（可自定义，如改为pins_constraint.tcl）
+    # ------------------- 批量生成引脚约束文件 -------------------
+    # 约束文件保存路径
     constraint_path = "./output/pins_constraint.xdc"
     # 初始化约束文件内容
     constraint_content = ""
     constraint_content += "# Copyright (c) 2026 by Tomood, All Rights Reserved.\n"
     constraint_content += "# WB: This document is generated automatically by Python. \n"
-    constraint_content += "# The clock and reset signals shall be added manually by the user.\n"
+    constraint_content += "# The clock signals shall be added manually by the user.\n"
     constraint_content += "# No fields shall be modified by users except for the clock and reset configurations.\n"
     constraint_content += "\n\n"
-    constraint_content += "# Add clk and rst's constraint here\n"
-    constraint_content += "# ++++++ clk and rst's constraint BEGIN ++++++\n"
-    constraint_content += "set_property -dict { IOSTANDARD LVCMOS33 PACKAGE_PIN clk} [get_ports {   }]\n"
-    constraint_content += "set_property -dict { IOSTANDARD LVCMOS33 PACKAGE_PIN rst_n} [get_ports {   }]\n"
-    constraint_content += "# ++++++ clk and rst's constraint  END  ++++++\n\n"
+    constraint_content += "# Add clk pin constraint here\n"
+    constraint_content += "# ++++++ clk constraint BEGIN ++++++\n"
+    constraint_content += "set_property -dict { IOSTANDARD LVCMOS33 PACKAGE_PIN   } [get_ports {clk}]\n"
+    constraint_content += "# ++++++ clk constraint  END  ++++++\n\n"
     constraint_content += "# WB: DO NOT CHANGE THE FOLLOWING CODE !!!\n"
     constraint_content += "# WB: DO NOT CHANGE THE FOLLOWING CODE !!!\n"
     constraint_content += "# WB: DO NOT CHANGE THE FOLLOWING CODE !!!\n"
